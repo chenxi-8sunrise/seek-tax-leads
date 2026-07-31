@@ -59,7 +59,15 @@
 - 公开结构示例：`data\PRIVATE_CONTACTS.example.json`
 - 本机私有文件：`public\data\private\contacts.private.json`
 
-本机私有目录已被 `.gitignore` 排除，不会进入公开仓库。应用启动时会尝试读取该文件；文件不存在时自动使用公开演示数据。页面和 CSV 导出始终只使用 `maskedValue`，不会显示或导出 `privateValue`。
+本机私有目录已被 `.gitignore` 排除，不会进入公开仓库。默认使用公开演示数据；只有本机显式开启私有数据开关后，应用才会读取该文件。页面和 CSV 导出始终只使用 `maskedValue`，不会显示或导出 `privateValue`。
+
+如需在本机启用私有联系方式文件，复制 `.env.example` 为 `.env.local`，并将其改为：
+
+```text
+VITE_ENABLE_PRIVATE_DATASET=true
+```
+
+公开部署不设置该变量，因此不会请求或加载本机私有数据。
 
 录入号码时必须同时保存来源页面、采集日期与证据说明，只接受页面明确公开为企业业务联系，或与负责人身份明确关联的号码。无法证明来源的私人手机号不录入。
 

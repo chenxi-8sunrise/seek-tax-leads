@@ -17,6 +17,7 @@ function isPrivateContactEntry(value: unknown): value is PrivateContactEntry {
 }
 
 export async function loadLocalPrivateContacts(): Promise<PrivateContactEntry[]> {
+  if (import.meta.env.VITE_ENABLE_PRIVATE_DATASET !== "true") return [];
   try {
     const response = await fetch(
       `${import.meta.env.BASE_URL}data/private/contacts.private.json`,

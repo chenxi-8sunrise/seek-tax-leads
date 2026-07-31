@@ -1,0 +1,26 @@
+[
+  {
+    "enterpriseId": "real-001",
+    "contact": {
+      "id": "local-contact-001",
+      "type": "固话",
+      "maskedValue": "020-****8888",
+      "privateValue": "<FULL_PUBLIC_BUSINESS_PHONE_STORED_LOCALLY>",
+      "personName": "<PUBLIC_CONTACT_NAME_OR_EMPTY>",
+      "role": "<PUBLIC_ROLE_OR_EMPTY>",
+      "confidence": "待核验",
+      "score": 60,
+      "verified": false,
+      "sourceCount": 1,
+      "lastVerifiedAt": "YYYY-MM-DD",
+      "sources": [
+        {
+          "label": "<PUBLIC_SOURCE_TITLE>",
+          "url": "https://example.gov.cn/public-source-page",
+          "collectedAt": "YYYY-MM-DD",
+          "note": "仅录入页面明确公开为企业业务联系或与负责人身份关联的号码。"
+        }
+      ]
+    }
+  }
+]

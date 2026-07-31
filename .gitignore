@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vite/
+coverage/
+.research/
+qa/
+*.log
+
+# Private contact datasets must never be committed.
+data/private/
+public/data/private/
+src/data/private/
+*.private.json
+*.private.csv
+.env
+.env.*
+!.env.example
